@@ -1,4 +1,5 @@
 import React from 'react';
+import LoadingSpinner from "@/components/Loading/Loading";
 
 interface ImageDisplayProps {
     imageUrl: string;
@@ -15,7 +16,7 @@ export const ImageDisplay: React.FC<ImageDisplayProps> = ({
         <div className="image-container" 
              onClick={onClick}>
             {isLoading ? (
-                <div className="loader">Загрузка...</div>
+                <LoadingSpinner/>
             ) : (
                 imageUrl && (
                     <img
